@@ -1,5 +1,7 @@
 # Psych2VSlice
 
+> **Beta:** Bu araç geliştirme aşamasındadır; bazı mod içerikleri henüz doğru dönüştürülmeyebilir. Dışa aktarılan dosyaları oyunda kullanmadan önce kontrol edin.
+
 Convert **Friday Night Funkin' Psych Engine** mods to the **V-Slice** (Polymod) format, including Freeplay registration. Everything runs in your browser: drop a mod folder or a `.zip`, check the result, download a Polymod `.zip`.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
