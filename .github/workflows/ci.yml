@@ -21,6 +21,8 @@ jobs:
           cache: npm
       - name: Configure Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - name: Install
         run: npm ci --no-audit --no-fund
       - name: Type-check
